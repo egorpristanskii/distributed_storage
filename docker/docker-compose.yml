@@ -20,5 +20,4 @@ services:
       - ${WORKSPACE}:/home/devel/workspace:rw
       - ${HOME}/.ssh:/home/devel/.ssh
       - ${HOME}/.gitconfig:/home/devel/.gitconfig
-      - ${HOME}/.zshrc:/home/devel/.zshrc:ro
     entrypoint: '/bin/zsh'
